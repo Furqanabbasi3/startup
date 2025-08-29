@@ -1,0 +1,285 @@
+margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{ background-color: #333;
+      /* background: #f9f9f9; */
+      color: #333;
+    }
+
+    /* Navbar */
+    header {
+        background-color: #111827;
+      /* background: #0d1573; */
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 22px;
+    }
+    .logo{
+        width: 100%;
+        height: auto;
+        max-width: 100px;
+        max-height: 80px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url("img/aja.jfif") no-repeat center/cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+
+    .hero h2 {
+      background: rgba(0,0,0,0.6);
+      padding: 15px 25px;
+      border-radius: 8px;
+    }
+
+    /* Services */
+    .services {
+      padding: 50px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .services h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 28px;
+      color: #0d1573;
+    }
+
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+        /* background-color: #333; */
+      /* background: white; */
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      flex: 1 1 250px;
+      max-width: 300px;
+      padding: 20px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      width: 250px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #0d1573;
+    }
+
+    .card p {
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .card button {
+      background: #0d1573;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .card button:hover {
+      background: #00b5ef;
+    }
+:root{
+  --bg:#0f172a;         /* slate-900 */
+  --muted:#94a3b8;      /* slate-400 */
+  --text:#e2e8f0;       /* slate-200 */
+  --accent:#22c55e;     /* green-500 */
+  --card:#111827;       /* gray-900 */
+  --ring: rgba(34,197,94,.4);
+}
+
+@media (prefers-color-scheme: light){
+  :root{
+    --bg:#0b1220;
+    --card:#0e1526;
+  }
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Inter, Arial, "Noto Naskh Arabic", "Noto Nastaliq Urdu", sans-serif;
+  background:#fff;
+  color:#111827;
+}
+
+/* ===== Footer ===== */
+.hs-footer{
+  background:linear-gradient(180deg, var(--bg), #0b1220 60%, #0a0f1e);
+  color:var(--text);
+  padding:48px 20px 16px;
+}
+
+.hs-footer a{ color:inherit; text-decoration:none; }
+.hs-footer a:hover{ color:#fff; text-decoration:underline; text-underline-offset:2px; }
+
+.hs-footer__top{
+  max-width:1200px; margin:0 auto;
+  display:grid;
+  gap:28px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width:768px){
+  .hs-footer__top{
+    grid-template-columns: 1.3fr 1fr 1fr 1.4fr;
+    align-items:flex-start;
+  }
+}
+
+.hs-col h4{
+  margin:0 0 12px;
+  font-size:1.05rem;
+  letter-spacing:.2px;
+}
+
+.brand .logo{
+  display:flex; align-items:center; gap:10px; margin-bottom:8px;
+  font-weight:700; letter-spacing:.3px;
+}
+.logo-icon{ font-size:1.6rem }
+.logo-text{ font-size:1.2rem }
+.logo-text span{ color:var(--accent) }
+
+.tagline{
+  margin:6px 0 14px;
+  color:var(--muted);
+  line-height:1.6;
+}
+
+.badges{
+  display:flex; gap:10px; flex-wrap:wrap;
+}
+.badges img{
+  background: #fff; border-radius:10px; height:42px; width:auto;
+}
+
+.links ul, .services ul{
+  list-style:none; padding:0; margin:0;
+  display:grid; gap:8px;
+}
+.links a, .services a{ color:var(--muted) }
+.links a:hover, .services a:hover{ color:#fff }
+
+.contact .contact-list{
+  list-style:none; padding:0; margin:0 0 14px;
+  display:grid; gap:6px; color:var(--muted);
+}
+.contact .contact-list a{ color:inherit; text-decoration:underline; text-underline-offset:2px; }
+
+.newsletter label{
+  display:block; font-size:.9rem; margin:6px 0;
+  color:#cbd5e1;
+}
+.newsletter .field{
+  display:flex; gap:8px; align-items:center;
+}
+.newsletter input{
+  flex:1; padding:12px 14px; border-radius:12px; border:1px solid #1f2937;
+  background:var(--card); color:#e5e7eb; outline:none;
+}
+.newsletter input:focus{
+  border-color:var(--accent); box-shadow:0 0 0 4px var(--ring);
+}
+.newsletter button{
+  padding:12px 16px; border-radius:12px; border:none; cursor:pointer;
+  background:var(--accent); color:#023; font-weight:700;
+}
+.newsletter small{ display:block; margin-top:6px; color:var(--muted) }
+
+.social{
+  display:flex; gap:10px; margin-top:14px;
+}
+.icon{
+  display:inline-flex; align-items:center; justify-content:center;
+  width:36px; height:36px; border-radius:10px; background:#0b1220; color:#cbd5e1;
+  border:1px solid #1f283b;
+}
+.icon:hover{ background:#0f1b34; color:#fff }
+
+.hs-footer__bottom{
+  max-width:1200px; margin:18px auto 0;
+  padding-top:14px; border-top:1px solid #1f283b;
+  display:flex; flex-direction:column; gap:10px; align-items:center; justify-content:space-between;
+}
+
+@media (min-width:640px){
+  .hs-footer__bottom{ flex-direction:row }
+}
+
+.policies{
+  list-style:none; padding:0; margin:0; display:flex; gap:16px; flex-wrap:wrap;
+}
+.policies a{ color:var(--muted) }
+.policies a:hover{ color:#fff }
+
+.copy{ margin:0; color:var(--muted) }
+
+/* Small tweaks for very narrow screens */
+@media (max-width:360px){
+  .newsletter .field{ flex-direction:column; align-items:stretch }
+  .newsletter button{ width:100% }
+}
+
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .hero {
+        height: 200px;
+      }
+      }
